@@ -1,0 +1,67 @@
+{
+  "topologies": [
+    {
+      "id": 1779097722374,
+      "name": "????",
+      "nodes": [
+        {
+          "y": 200,
+          "diameter": 3,
+          "x": 100
+        }
+      ],
+      "edges": [
+        {
+          "to": 1,
+          "from": 0
+        }
+      ],
+      "nodeCount": 1,
+      "edgeCount": 1,
+      "created_at": "2026-05-18T09:48:42.374374785Z",
+      "timestamp_ms": 1779097722374
+    }
+  ],
+  "signals": [
+    {
+      "id": 1779097858135,
+      "score": 1500,
+      "simulationTime": 2.35,
+      "coverage": 0.85,
+      "sourceNode": 0,
+      "nodeCount": 5,
+      "edgeCount": 4,
+      "propagationEvents": [
+        {
+          "branch_count": 3,
+          "from_node": 0,
+          "type": "signal_start",
+          "to_node": 1,
+          "time": 0,
+          "intensity": 0.95,
+          "timestamp": "2026-05-18T09:50:58.135135723Z",
+          "timestamp_unix": 1779097858135,
+          "direction_vector": {
+            "dx": 1,
+            "dy": 0,
+            "angle_radians": 0,
+            "angle_degrees": 0,
+            "from_index": 0,
+            "to_index": 1,
+            "hop_direction": "forward"
+          },
+          "signal_magnitude": 0.95,
+          "propagation_id": "0_1_1779097858135"
+        }
+      ],
+      "edgeConductivities": [],
+      "parameters": {},
+      "created_at": "2026-05-18T09:50:58.135135776Z",
+      "timestamp_ms": 1779097858135,
+      "total_propagation_distance": 1,
+      "average_propagation_speed": 0,
+      "signal_diversity_index": 2
+    }
+  ],
+  "propagationTraces": []
+}
